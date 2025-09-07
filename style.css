@@ -1,0 +1,174 @@
+* {
+    box-sizing: border-box;
+}
+
+#first-line {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px; 
+}
+
+
+#rec-cir {
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    width: 50%;
+    margin-bottom: 10px;
+}
+
+#small-rec {
+    background-color: black;
+    width: 30px;
+    height: 10px;
+}
+
+#circule {
+    margin-right: 2px;
+}
+
+
+#rects {
+    width: 33%;
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.rect {
+    width: 60px;
+    height: 20px;
+    background-color: black;
+    margin-left: 10px;
+}
+
+
+
+#art-cir {
+    display: flex;
+  
+    transform: translateX(150px);
+}
+
+#article {
+    display: inline-flex;
+    flex-direction: column;
+    width: 50%;
+    /* margin-right: 20px; */
+}
+
+#big-cir {
+    font-size: 200px;
+}
+
+
+#last-line {
+    display: flex;
+    flex-direction: row;
+    flex-flow: wrap;
+    height: 600px;
+}
+
+#big-rects {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    align-content: start;
+    /* margin: 10px; */
+    justify-content: space-evenly;
+    width: 33%;
+
+}
+
+.big-rect {
+    width: 200px;
+    height: 150px;
+    background-color: black;
+    margin-bottom: 10px;
+}
+
+
+
+#arts {
+    display: inline-flex;
+    flex-direction: column;
+    width: 30%;
+    margin: 20px;
+}
+
+
+.rectangular {
+    background-color: black;
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+}
+
+#arts-recs {
+    display: inline-flex;
+    flex-direction: column;
+    width: 30%;
+}
+
+#last-articals {
+    width: 65%;
+    display: flex;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+}
+
+@media only screen and (max-width: 768px) {
+    #big-rects {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+    }
+
+    .big-rect {
+        width: 200px;
+        height: 100px;
+        background-color: black;
+        margin-right: 10px;
+    }
+
+    #arts {
+        display: inline-flex;
+        flex-direction: column;
+        width: 50%;
+        margin: 20px;
+    }
+
+    #arts-recs {
+        display: inline-flex;
+        flex-direction: column;
+        width: 50%;
+    }
+
+    #last-articals {
+        width: 100%;
+        display: flex;
+    }
+}
+
+@media only screen and (max-width: 320px) {
+    #big-rects {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    #rects {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+    }
+
+    #last-articals {
+        display: flex;
+        flex-direction: column;
+    }
+}
